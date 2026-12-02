@@ -23,7 +23,7 @@ Table Users as USR {
 
 Table UserPreferences as PREF {
 	id varchar(260) [increment, not null, pk]
-	userId varchar(260) [not null]
+	userId varchar(260) [unique, not null]
 	imagePath varchar(260)
 	defaultTheme int
 	createdAt timestamp [not null, default: `now()`]
